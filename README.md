@@ -1,26 +1,46 @@
-Data Analysis Project with Python | Step-by-Step Guide 🚀
+# Titanic Data Analysis
 
-Youtube Link: 
+> Exploring passenger survival patterns on the Titanic using Python and data analysis techniques. Demonstrates **data cleaning, exploratory analysis, and visualization skills** for a portfolio-ready project.
 
-🔥 What You'll Learn:
+---
 
-✅ Data collection and cleaning
+## 📝 Project Overview
+This project analyzes the **Titanic passenger dataset** to answer:  
+**“Which factors influenced passenger survival?”**  
 
-✅ Exploratory Data Analysis (EDA)
+It simulates a real-world business scenario where insights from data drive decisions.
 
-✅ Data visualization with Matplotlib & Seaborn
+---
 
-✅ Statistical analysis & insights extraction
+## 🛠️ Tools & Technologies
+- Python: Pandas, NumPy, Matplotlib, Seaborn  
+- Jupyter Notebook  
+- GitHub  
 
-✅ Best practices for data analysis
+---
 
+## 📊 Dataset
+- Source: [Kaggle Titanic Dataset](https://www.kaggle.com/c/titanic/data)  
+- Records: 891 passengers  
+- Features include: `Survived`, `Pclass`, `Sex`, `Age`, `SibSp`, `Parch`, `Fare`, `Embarked`  
 
-📌 Tools & Libraries Used:
+---
 
-✔️ Pandas
+## 🔍 Key Analysis & Insights
+- **Gender:** Females had significantly higher survival rates than males  
+- **Class:** First-class passengers survived more than second and third classes  
+- **Age & Family:** Children and passengers in small families (2–4 members) had better survival chances  
 
-✔️ NumPy
+> 💡 You can include charts here as screenshots from your `visuals/` folder  
 
-✔️ Matplotlib & Seaborn
+---
 
-✔️ Scikit-learn (if applicable)
+## 🚀 Next Steps / Future Work
+- Build predictive models (Logistic Regression, Random Forest)  
+- Explore feature importance and survival prediction accuracy  
+- Enhance visualizations with interactive dashboards (Power BI / Tableau)  
+
+---
+
+## 📁 Repository Structure
+
